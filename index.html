@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moïse Assoumani — Portfolio</title>
+  <meta name="description" content="Portfolio de Moïse Assoumani, étudiant en Management des Projets Numériques à l'ESCEN, Lomé.">
+  <meta name="theme-color" content="#111214">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("moise-theme");
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", theme === "light" ? "#f8f4ec" : "#111214");
+        }
+        var lang = localStorage.getItem("moise-lang");
+        if (lang === "fr" || lang === "en" || lang === "ee") document.documentElement.lang = lang;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m18 6-12 12"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.9 4.9 1.4 1.4"/><path d="m17.7 17.7 1.4 1.4"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m4.9 19.1 1.4-1.4"/><path d="m17.7 6.3 1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 4 9 15 15 0 0 1-4 9 15 15 0 0 1-4-9 15 15 0 0 1 4-9Z"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Retour à l'accueil" data-i18n-aria="brand.aria">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" focusable="false">
+            <rect x="1" y="1" width="34" height="34" rx="10.5"></rect>
+            <path d="M10 25V12l8 9 8-9v13"></path>
+          </svg>
+        </span>
+        <span class="brand-name">Moïse Assoumani</span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Navigation principale" data-i18n-aria="nav.aria">
+        <a class="nav-link" href="#home" data-nav="home" data-i18n="nav.home">Accueil</a>
+        <a class="nav-link" href="#work" data-nav="work" data-i18n="nav.work">Expériences</a>
+        <a class="nav-link" href="#about" data-nav="about" data-i18n="nav.about">À propos</a>
+        <a class="nav-link" href="#skills" data-nav="skills" data-i18n="nav.skills">Compétences</a>
+        <a class="nav-link nav-link--mobile" href="#contact" data-nav="contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="tool-btn theme-toggle" type="button" id="themeToggle" aria-label="Passer en mode clair">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+
+        <div class="lang-switch">
+          <button class="tool-btn lang-toggle" type="button" id="langToggle" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu" aria-label="Changer de langue">
+            <svg class="icon icon-globe" aria-hidden="true"><use href="#i-globe"/></svg>
+            <span class="lang-code" id="langCode">FR</span>
+            <svg class="icon icon-caret" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+          </button>
+          <div class="lang-menu" id="langMenu" role="menu" hidden>
+            <button class="lang-option is-active" type="button" role="menuitemradio" aria-checked="true" data-lang="fr" lang="fr">
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"/></svg>
+              <span class="lang-option-name">Français</span>
+              <span class="lang-option-code">FR</span>
+            </button>
+            <button class="lang-option" type="button" role="menuitemradio" aria-checked="false" data-lang="en" lang="en">
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"/></svg>
+              <span class="lang-option-name">English</span>
+              <span class="lang-option-code">EN</span>
+            </button>
+            <button class="lang-option" type="button" role="menuitemradio" aria-checked="false" data-lang="ee" lang="ee">
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"/></svg>
+              <span class="lang-option-name">Ewe</span>
+              <span class="lang-option-code">EE</span>
+            </button>
+          </div>
+        </div>
+
+        <a class="header-cta" href="#contact" data-nav="contact" aria-label="Me contacter" data-i18n-aria="cta.contact">
+          <span data-i18n="cta.contact">Me contacter</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Ouvrir le menu">
+          <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+    <span class="header-progress" aria-hidden="true"></span>
+  </header>
+  <div class="nav-scrim" id="navScrim" hidden></div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="section hero" id="home" data-section="home">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Bonjour, je suis</span></p>
+          <h1 class="hero-title">
+            <span class="hero-name">Moïse</span>
+            <span class="hero-name hero-name--outline">Assoumani.</span>
+          </h1>
+          <p class="hero-role"><span data-i18n="hero.role">Étudiant en Management des Projets Numériques</span> <span class="hero-role-at">— ESCEN, Lomé</span></p>
+          <p class="hero-lead" data-i18n="hero.lead">Je construis mon parcours entre la gestion de projet, le digital et le terrain. Trois stages, des outils concrets, et l'envie de bien faire.</p>
+
+          <div class="hero-actions">
+            <a class="btn-primary" href="mailto:moiseassoumani@gmail.com">
+              <span data-i18n="hero.cta">Me contacter</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+            <div class="hero-socials">
+              <a class="social-pill" href="https://www.linkedin.com/in/mo%C3%AFse-assoumani-a4bb3333a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+              </a>
+              <a class="social-pill" href="mailto:moiseassoumani@gmail.com" aria-label="Email">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-wrap" id="portrait">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-float">
+              <span class="portrait-bubble" id="portraitBubble" data-i18n="hero.greet" aria-hidden="true">Coucou 👋</span>
+              <button class="portrait-stage" id="portraitStage" type="button" aria-label="Faire un coucou à Moïse" data-i18n-aria="hero.portraitLabel">
+                <picture>
+                  <source type="image/webp" srcset="assets/moise-cutout-420.webp 420w, assets/moise-cutout-720.webp 720w, assets/moise-cutout-1000.webp 1000w" sizes="(max-width: 700px) 86vw, (max-width: 980px) 440px, 520px">
+                  <img class="portrait-img" src="assets/moise-cutout.png" width="900" height="1201" alt="Portrait de Moïse Assoumani" data-i18n-alt="hero.imgAlt" fetchpriority="high" decoding="async" draggable="false">
+                </picture>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-bottom-left">
+          <span class="hero-location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Lomé, Togo</span>
+        </div>
+        <a class="scroll-hint" href="#work">
+          <span class="scroll-hint-line" aria-hidden="true"></span>
+          <span data-i18n="hero.scroll">Défiler</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- EXPERIENCES / PROJECTS -->
+    <section class="section section-work" id="work" data-section="work">
+      <div class="section-head">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="work.eyebrow">01 / Expériences</span></p>
+        <h2 class="section-title" data-i18n-html="work.title">Ce que j'ai <span class="text-accent">vécu</span> sur le terrain.</h2>
+      </div>
+
+      <div class="work-list">
+        <article class="work-card">
+          <div class="work-num">01</div>
+          <div class="work-body">
+            <div class="work-top">
+              <p class="work-type" data-i18n="work1.type">Stage · Vente &amp; relation client</p>
+              <p class="work-date" data-i18n="work1.date">Avril — Sept. 2026</p>
+            </div>
+            <h3 class="work-title" data-i18n="work1.title">Conseiller de vente</h3>
+            <p class="work-place" data-i18n="work1.place">T-Pack — La solution d'emballage, Lomé</p>
+            <p class="work-desc" data-i18n="work1.desc">Appels sortants, qualification des prospects, scripts commerciaux et suivi de la facturation. Le genre de travail où il faut être clair, régulier et à l'écoute.</p>
+            <div class="work-tags">
+              <span class="tag" data-i18n="work1.tag1">Prospection</span>
+              <span class="tag" data-i18n="work1.tag2">Scripts d'appel</span>
+              <span class="tag" data-i18n="work1.tag3">Suivi client</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-num">02</div>
+          <div class="work-body">
+            <div class="work-top">
+              <p class="work-type" data-i18n="work2.type">Bénévolat · Organisation</p>
+              <p class="work-date" data-i18n="work2.date">2025 — 2026</p>
+            </div>
+            <h3 class="work-title" data-i18n="work2.title">Arbitre</h3>
+            <p class="work-place" data-i18n="work2.place">Robotics for Good Youth Challenge — FIRST LEGO League, Togo</p>
+            <p class="work-desc" data-i18n="work2.desc">Arbitrage lors de la première compétition nationale de robotique au secondaire au Togo. Application des règles, rapports d'évaluation et coordination avec l'équipe.</p>
+            <div class="work-tags">
+              <span class="tag" data-i18n="work2.tag1">Robotique</span>
+              <span class="tag" data-i18n="work2.tag2">Rigueur</span>
+              <span class="tag" data-i18n="work2.tag3">Travail d'équipe</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-num">03</div>
+          <div class="work-body">
+            <div class="work-top">
+              <p class="work-type" data-i18n="work3.type">Stage · Relation client</p>
+              <p class="work-date" data-i18n="work3.date">Juil. — Août 2024</p>
+            </div>
+            <h3 class="work-title" data-i18n="work3.title">Assistant chargé de clientèle</h3>
+            <p class="work-place" data-i18n="work3.place">ESCEN — École Supérieure de Commerce et d'Économie Numériques</p>
+            <p class="work-desc" data-i18n="work3.desc">Prospection téléphonique et traitement de bases de données pour l'école. Premier vrai contact avec le rythme et les attentes du monde professionnel.</p>
+            <div class="work-tags">
+              <span class="tag" data-i18n="work3.tag1">Prospection</span>
+              <span class="tag" data-i18n="work3.tag2">Base de données</span>
+              <span class="tag" data-i18n="work3.tag3">Communication</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT / EDUCATION -->
+    <section class="section section-about" id="about" data-section="about">
+      <div class="section-head">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="about.eyebrow">02 / À propos</span></p>
+        <h2 class="section-title" data-i18n-html="about.title">Un parcours qui se <span class="text-accent">construit.</span></h2>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-text">
+          <p class="about-lead" data-i18n="about.lead">Je m'appelle Moïse, j'ai 20 ans et j'étudie le management des projets numériques à l'ESCEN, à Lomé.</p>
+          <p class="about-body" data-i18n="about.body">Ce qui me plaît dans le digital, c'est le côté concret : organiser, tester, améliorer. Mes stages m'ont appris à parler aux gens, à être fiable et à garder le cap quand il faut avancer.</p>
+          <div class="about-signature">
+            <span class="signature-name">Moïse Assoumani</span>
+            <span class="signature-place" data-i18n="about.signaturePlace">Lomé, Togo</span>
+          </div>
+        </div>
+
+        <div class="about-timeline">
+          <p class="timeline-label" data-i18n="about.timelineLabel">Formation</p>
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <p class="timeline-year" data-i18n="edu1.year">2023 — 2026</p>
+              <h3 class="timeline-title" data-i18n="edu1.title">Management des Projets Numériques</h3>
+              <p class="timeline-place" data-i18n="edu1.place">ESCEN — 3e année, Lomé</p>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <p class="timeline-year" data-i18n="edu2.year">2023</p>
+              <h3 class="timeline-title" data-i18n="edu2.title">Baccalauréat scientifique</h3>
+              <p class="timeline-place" data-i18n="edu2.place">Lycée Hédzranawoé, Lomé</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-skills" id="skills" data-section="skills">
+      <div class="section-head">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="skills.eyebrow">03 / Compétences</span></p>
+        <h2 class="section-title" data-i18n-html="skills.title">Les outils que j'ai en <span class="text-accent">main.</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <p class="skill-card-label" data-i18n="skills.toolsLabel">Outils numériques</p>
+          <ul class="skill-list">
+            <li>WordPress</li>
+            <li>HTML &amp; CSS</li>
+            <li>FlutterFlow</li>
+            <li>Canva</li>
+            <li>Notion</li>
+            <li>Brevo</li>
+            <li>Word / PowerPoint</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <p class="skill-card-label" data-i18n="skills.langsLabel">Langues</p>
+          <div class="lang-list">
+            <div class="lang-row">
+              <span class="lang-name" data-i18n="skills.langFr">Français</span>
+              <span class="lang-level" data-i18n="skills.levelIntermediate">Intermédiaire</span>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name" data-i18n="skills.langEn">Anglais</span>
+              <span class="lang-level" data-i18n="skills.levelIntermediate">Intermédiaire</span>
+            </div>
+            <div class="lang-row">
+              <span class="lang-name" data-i18n="skills.langZh">Chinois</span>
+              <span class="lang-level" data-i18n="skills.levelBeginner">Débutant</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <p class="skill-card-label" data-i18n="skills.fieldLabel">Sur le terrain</p>
+          <ul class="skill-list skill-list--plain">
+            <li data-i18n="skills.field1">À l'aise à l'oral</li>
+            <li data-i18n="skills.field2">Ponctuel</li>
+            <li data-i18n="skills.field3">Travail en équipe</li>
+            <li data-i18n="skills.field4">Organisation</li>
+          </ul>
+        </div>
+
+        <div class="skill-card skill-card--accent">
+          <p class="skill-card-label" data-i18n="skills.nowLabel">En ce moment</p>
+          <p class="skill-now" data-i18n="skills.now">Je cherche un stage ou une mission où je peux apprendre vite et être utile sur de vrais projets.</p>
+          <a class="skill-cv-link" href="assets/CV-Moise-ASSOUMANI.pdf" download>
+            <span data-i18n="skills.cv">Télécharger mon CV</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-contact" id="contact" data-section="contact">
+      <div class="section-head">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="contact.eyebrow">04 / Contact</span></p>
+        <h2 class="section-title section-title--big" data-i18n-html="contact.title">Travaillons <span class="text-accent">ensemble.</span></h2>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-main">
+          <p class="contact-intro" data-i18n="contact.intro">Un stage, un projet, une question ? Écrivez-moi, je réponds avec plaisir.</p>
+          <a class="contact-mail" href="mailto:moiseassoumani@gmail.com">
+            <span class="contact-mail-label" data-i18n="contact.emailLabel">Email</span>
+            <span class="contact-mail-value">moiseassoumani@gmail.com</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+          </a>
+        </div>
+
+        <div class="contact-details">
+          <div class="contact-row">
+            <span class="contact-key" data-i18n="contact.phoneKey">Téléphone</span>
+            <a class="contact-val" href="tel:+22891189770">+228 91 18 97 70</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-key" data-i18n="contact.linkedinKey">LinkedIn</span>
+            <a class="contact-val" href="https://www.linkedin.com/in/mo%C3%AFse-assoumani-a4bb3333a" target="_blank" rel="noopener noreferrer">moise-assoumani <svg class="icon icon-inline" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-key" data-i18n="contact.locationKey">Localisation</span>
+            <span class="contact-val" data-i18n="contact.location">Lomé, Nukafu — Togo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-copy">© <span id="year">2026</span> Moïse Assoumani</p>
+      <a class="footer-top" href="#home"><span data-i18n="footer.top">Retour en haut</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
