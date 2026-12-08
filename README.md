@@ -1,6 +1,6 @@
 # Portfolio — Moïse Assoumani
 
-Portfolio personnel de **Moïse Assoumani**, étudiant en 3ᵉ année de Management des Projets Numériques à l'ESCEN (Lomé, Togo).
+Portfolio personnel de **Moïse Assoumani**, titulaire d'une licence en Management des Projets Numériques à l'ESCEN (Lomé, Togo).
 
 ## Ouvrir le site
 
@@ -24,7 +24,7 @@ Double-cliquez sur `index.html`. Tout fonctionne en local, sans installation.
 - **Textes** : dans `index.html` et `cv.html`.
 - **Traductions** : `js/i18n.js` contient les versions anglaise et éwé ; le français reste la source dans `index.html`.
 - **Couleurs** : variables en haut de `css/style.css` (`:root` pour le sombre, `:root[data-theme="light"]` pour le clair).
-- **Photo** : remplacer `assets/moise.jpg` et les fichiers `.webp` (mêmes noms).
+- **Photo** : le portrait du site utilise les fichiers `assets/moise-cutout*.webp` / `.png` (détourage transparent) ; le CV utilise `assets/moise.jpg` et les fichiers `moise-*.webp`.
 - **Logo / favicon** : `assets/favicon.svg` et le SVG du monogramme dans l'en-tête de `index.html`.
 - **Polices** : Plus Jakarta Sans (et Fraunces pour le CV), auto-hébergées dans `assets/fonts/`.
 
