@@ -283,18 +283,33 @@
   /* ---------- Subtle reveal on scroll ---------- */
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var revealItems = Array.prototype.slice.call(document.querySelectorAll(
-    ".work-card, .timeline-item, .skill-card, .about-text, .about-timeline, .contact-main, .contact-details"
+    ".section-head, .work-card, .timeline-item, .skill-card, .about-text, .about-timeline, .contact-main, .contact-details"
   ));
 
   if (!reduce && "IntersectionObserver" in window) {
     revealItems.forEach(function (el) {
       el.classList.add("reveal");
     });
+
+    // Stagger elements that share the same parent (cards, rows, timeline…)
+    revealItems.forEach(function (el) {
+      var parent = el.parentElement;
+      if (!parent) return;
+      var group = Array.prototype.filter.call(parent.children, function (child) {
+        return child.classList && child.classList.contains("reveal");
+      });
+      var index = group.indexOf(el);
+      if (index > 0) el.style.transitionDelay = (Math.min(index, 6) * 70) + "ms";
+    });
+
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          io.unobserve(entry.target);
+          var el = entry.target;
+          el.classList.add("is-visible");
+          io.unobserve(el);
+          // Once the entrance is over, drop the inline delay so hover motion stays instant.
+          window.setTimeout(function () { el.style.transitionDelay = ""; }, 1400);
         }
       });
     }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });

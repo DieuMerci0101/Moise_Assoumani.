@@ -57,7 +57,7 @@ window.MOISE_I18N = {
 
     "about.eyebrow": "02 / About",
     "about.title": "A path that is being <span class=\"text-accent\">built.</span>",
-    "about.lead": "I'm Moïse Assoumani, holder of a Bachelor's degree in Digital Project Management from ESCEN in Lomé. I'm 20 and I like concrete projects.",
+    "about.lead": "I'm Moïse Assoumani, holder of a Bachelor's degree in Digital Project Management from ESCEN in Lomé.",
     "about.body": "What I like about digital work is how concrete it is: organising, testing, improving. My internships taught me to talk to people, be reliable and stay on course when it's time to move forward.",
     "about.signaturePlace": "Lomé, Togo",
     "about.timelineLabel": "Education",
@@ -155,7 +155,7 @@ window.MOISE_I18N = {
 
     "about.eyebrow": "02 / Ku ɖe",
     "about.title": "Mɔzɔzɔ si wole <span class=\"text-accent\">tutum.</span>",
-    "about.lead": "Nye ŋkɔe nye Moïse Assoumani, mexɔ licence le dijitaal dɔwɔɖoɖowo dzikpɔkpɔ ŋu le ESCEN, le Lomé. Mexɔ ƒe 20 eye melɔ̃a dɔ ŋutɔŋutɔwo.",
+    "about.lead": "Nye ŋkɔe nye Moïse Assoumani, mexɔ licence le dijitaal dɔwɔɖoɖowo dzikpɔkpɔ ŋu le ESCEN, le Lomé.",
     "about.body": "Nusi melɔ̃na le dijitaal ŋue nye akpa si le nyateƒe me: ɖoɖowɔwɔ, dodokpɔ kple ŋgɔyiyi. Nye dɔsrɔ̃ƒewo fiam alesi maƒo nu kple amewo, anye amesi dzi woate ŋu aka ɖo eye manɔ mɔ dzi ne mele ŋgɔ yim.",
     "about.signaturePlace": "Lomé, Togo",
     "about.timelineLabel": "Hehenana",
